@@ -83,7 +83,7 @@ ul {
     padding: 16px 0;
 }
 
-.header-container {
+.header-inner {
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -205,17 +205,20 @@ ul {
 
 .team-item {
     background-color: #ffffff;
-    border: 1px solid #e7e9fc;
+    border: none;
     border-radius: 8px;
-    padding: 16px;
     text-align: center;
+    
 }
 
 .team-item img {
     width: 100%;
     height: auto;
     display: block;
-    border-radius: 8px 8px 0 0;
+    border-radius:  8px 8px 0 0;
+    object-fit: cover;
+    clip-path: inset(1px round 8px);
+
 }
 
 .team-item p {
@@ -236,7 +239,6 @@ ul {
     width: calc((100% - 40px) / 3);
     border-bottom: 1px solid #e7e9fc;
     background-color: #ffffff;
-    padding: 16px;
     display: flex;
     flex-direction: column;
     box-sizing: border-box;
